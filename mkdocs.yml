@@ -1,0 +1,18 @@
+site_name: Gege的Python 进阶之路
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - content.code.copy
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+nav:
+  - 首页: index.md
+  - 00 学习计划: 00_Plan/AI_Native_BA_学习方案.md
+
